@@ -1,0 +1,33 @@
+# Configuración sensible o local
+.env
+
+# Dependencias y paquetes
+vendor/
+
+# Archivos de logs
+*.log
+app/Logs/*
+!/app/Logs/.gitkeep
+
+# Cachés
+cache/
+tmp/
+*.cache
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de IDE o editores
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Archivos de despliegue
+*.zip
+*.tar.gz
+
+# Backup
+/backups/*
+!/backups/.gitkeep
